@@ -1,0 +1,54 @@
+ids,bday,enrolldate,expgradate,Rank,Major,Gender,Athlete,Height,Weight,Smoking,Sprint,MileMinDur,English,Reading,Math,Writing,State,LiveOnCampus,HowCommute,CommuteTime,SleepTime,StudyTime
+23217,11/26/1995,04-Aug-14,13-May-19,Freshman,Pre Med,Male,Non-athlete,71.41,224.02,Nonsmoker,6.475,00:06:03,75.2,81.54,66.66,85.38,In state,Off-campus,Car,31,5,5
+38980,5/19/1995,04-Aug-14,11-May-20,Freshman,bio,Male,Non-athlete,74.92,165.06,Nonsmoker,8.926,00:10:40,88.44,84.15,78.38,69.52,In state,Off-campus,Car,27,6,5
+44413,03/12/1995,04-Aug-14,11-May-20,Freshman,Pre-med,Female,Non-athlete,69.43,207.72,Nonsmoker,8.157,00:12:40,86.85,91.25,76.93,84.01,In state,Off-campus,Car,30,5,9
+47050,02/06/1995,04-Aug-14,11-May-20,Freshman,psycho,Female,Non-athlete,62.89,158.85,Current smoker,7.256,00:09:18,84.3,78.72,72.52,80.03,In state,Off-campus,Car,32,3,12
+26707,10/15/1994,04-Aug-14,11-May-20,Freshman,Applied Math,Male,Non-athlete,77.91,172.53,Nonsmoker,8.991,00:07:11,83.82,87.67,70.43,74.04,Out of state,Off-campus,Car,23,5,3
+45559,2/28/1994,04-Aug-14,11-May-20,Freshman,Spanish,Male,Non-athlete,67.32,216.58,Past smoker,6.451,00:05:05,76.55,74.41,64.2,71.37,In state,Off-campus,Car,30,7,4
+46808,02/12/1994,04-Aug-14,13-May-19,Freshman,music - piano performance,Male,Non-athlete,71.79,155.62,Current smoker,7.221,00:06:55,90.18,81.7,80.51,75.58,In state,Off-campus,Public transit,45,7,6
+41397,4/19/1993,04-Aug-14,11-May-20,Freshman,none of ur bisness!,Female,Non-athlete,58.93,163.72,Nonsmoker,6.673,00:08:18,84.86,80.98,71.64,86.86,In state,Off-campus,Car,20,10,6
+36655,6/16/1995,05-Aug-13,13-May-19,Sophomore,biostatistics,Male,Athlete,64.39,194.98,Nonsmoker,5.27,00:06:08,81.9,81.98,73.83,73.72,In state,Off-campus,Car,24,8,6
+36104,6/23/1994,05-Aug-13,13-May-19,Sophomore,eudcation,Male,Athlete,70.74,175.65,Nonsmoker,4.716,00:06:19,76.49,89.04,62.25,67.08,In state,Off-campus,Car,26,1,10
+42783,04/03/1994,05-Aug-13,14-May-18,Sophomore,Neuroscience,Male,Non-athlete,61.66,181.77,Current smoker,7.332,00:06:52,87.71,91.03,76.42,84.27,In state,Off-campus,Car,28,7,2
+49879,01/07/1994,05-Aug-13,14-May-18,Sophomore,exercise science,Male,Athlete,72.09,217.25,Nonsmoker,5.46,00:06:27,72.8,73.18,53.71,72.41,Out of state,Off-campus,Car,27,6,4
+20402,12/31/1993,05-Aug-13,14-May-18,Sophomore,biz admin,Male,Non-athlete,62.46,202.77,Nonsmoker,6.132,00:07:14,74.15,80.96,69.39,75.77,In state,Off-campus,Car,30,9,7
+23731,11/20/1993,05-Aug-13,13-May-19,Sophomore,Theater,Male,Athlete,72.69,209.32,Nonsmoker,5.554,00:06:26,87.83,84.06,63.32,72.53,In state,Off-campus,Public transit,57,4,3
+29238,9/14/1993,05-Aug-13,14-May-18,Sophomore,Urban studies,Male,Athlete,76.44,195.2,Nonsmoker,5.232,00:06:28,86.46,91.52,74.07,78.15,In state,Off-campus,Car,33,8,13
+30720,8/27/1993,05-Aug-13,14-May-18,Sophomore,pan-african studies and english,Male,Non-athlete,64.83,159.95,Nonsmoker,6.897,00:07:47,82.06,78.72,73.13,73.33,In state,Off-campus,Car,21,13,12
+36336,6/18/1993,05-Aug-13,14-May-18,Sophomore,Economics,Female,Non-athlete,67.7,123.31,Nonsmoker,8.103,00:13:41,82.15,96.24,67.59,79.11,In state,Off-campus,Car,26,3,4
+32712,08/03/1992,05-Aug-13,14-May-18,Sophomore,Exercise Science (Exercise Specialist),Male,Non-athlete,67.81,318.87,Current smoker,5.99,00:05:32,90.29,78.63,65.35,76.83,In state,Off-campus,Car,27,3,9
+26199,10/22/1991,05-Aug-13,14-May-18,Sophomore,bphil,Female,Non-athlete,64.88,162.8,Nonsmoker,7.99,00:12:06,83.2,76.03,54.85,85.8,In state,Off-campus,Car,20,2,8
+26262,10/22/1990,05-Aug-13,14-May-18,Sophomore,"Double major in Sociology and Psychology, minor in history",Male,Non-athlete,66.64,161.08,Nonsmoker,7.207,00:07:39,83.59,81.11,83.54,76.56,In state,Off-campus,Car,28,8,11
+20758,12/26/1993,06-Aug-12,14-May-18,Junior,International Bussness,Male,Athlete,64.12,173.01,Nonsmoker,5.005,00:06:42,79.11,83.4,64.08,84.12,In state,Off-campus,Car,23,5,10
+22961,11/30/1993,06-Aug-12,08-May-17,Junior,broadcast journalism,Male,Athlete,69.73,221.92,Nonsmoker,5.585,00:06:37,82.18,81.02,66.15,79.47,Out of state,Off-campus,Car,40,11,6
+24480,11/11/1993,06-Aug-12,08-May-17,Junior,comm studies,Male,Athlete,77.19,207.04,Nonsmoker,5.392,00:07:15,86.69,80.53,63.2,70.74,Out of state,Off-campus,Walk,15,9,7
+27203,10/08/1993,06-Aug-12,08-May-17,Junior,"triple major in math, stats, and biology",Female,Non-athlete,77.03,220.63,Nonsmoker,7.423,00:09:52,89.33,95.46,82.45,86.08,In state,Off-campus,Bike,8,4,12
+27365,10/07/1993,06-Aug-12,08-May-17,Junior,poli sci,Female,Non-athlete,74.4,162.16,Past smoker,8.37,00:11:35,78.66,79.62,52.03,85.68,In state,Off-campus,Bike,6,4,3
+32069,08/11/1993,06-Aug-12,08-May-17,Junior,film studies,Male,Athlete,70.75,161.4,Nonsmoker,5.595,00:06:27,82.54,83.33,69.79,83.66,In state,Off-campus,Public transit,64,6,4
+36657,6/15/1993,06-Aug-12,14-May-18,Junior,Chemstry,Female,Non-athlete,70.71,169.66,Current smoker,8.232,00:11:07,91.91,91.58,67.08,85.88,In state,Off-campus,Car,28,3,9
+40662,4/29/1993,06-Aug-12,14-May-18,Junior,English with minor in spanish,Male,Athlete,76.12,220.77,Current smoker,5.671,00:07:42,81.41,74.4,65.1,76.24,Out of state,Off-campus,Car,25,4,4
+42216,04/09/1993,06-Aug-12,08-May-17,Junior,nursing,Male,Non-athlete,69.66,148.39,Past smoker,7.767,00:08:26,87.73,80.76,54.12,71.37,Out of state,Off-campus,Car,25,2,4
+43255,3/29/1993,06-Aug-12,08-May-17,Junior,polisci,Male,Non-athlete,65.56,186.21,Past smoker,6.363,00:06:16,79.12,76.14,72.92,71,In state,Off-campus,Car,23,7,4
+20243,01/02/1993,06-Aug-12,08-May-17,Junior,spanish,Female,Non-athlete,65.99,128.4,Past smoker,8.097,00:12:31,81.96,82.52,64.05,81.58,In state,Off-campus,Car,21,3,7
+25866,10/25/1992,06-Aug-12,08-May-17,Junior,Geography,Female,Athlete,67.29,158.08,Nonsmoker,6.212,00:07:01,77.78,85.61,65.15,76.63,In state,Off-campus,Car,27,5,10
+29967,09/06/1992,06-Aug-12,08-May-17,Junior,pre-med,Male,Non-athlete,74.28,264.16,Nonsmoker,6.091,00:08:06,73.27,82.94,70.89,76.99,In state,Off-campus,Car,30,6,19
+49137,1/17/1992,06-Aug-12,14-May-18,Junior,Philosophey,Male,Athlete,65.37,142.54,Current smoker,5.941,00:06:40,79.81,66.57,60.05,77.09,In state,Off-campus,Walk,16,7,9
+36681,6/18/1990,06-Aug-12,08-May-17,Junior,Geography,Male,Non-athlete,61.51,153.93,Current smoker,6.769,00:06:55,87.6,85.4,60.27,73.29,In state,Off-campus,Walk,9,5,9
+42520,04/06/1990,06-Aug-12,08-May-17,Junior,athletic training,Male,Non-athlete,70.79,196.86,Nonsmoker,7.068,00:07:32,85.68,77.2,70.87,69.61,In state,Off-campus,Car,33,3,8
+31434,8/19/1992,01-Aug-11,08-May-17,Senior,thaeter,Male,Non-athlete,61.75,182.23,Current smoker,6.801,00:05:07,92.32,91.04,73.11,73.45,In state,Off-campus,Car,27,3,6
+21610,12/17/1991,01-Aug-11,08-May-17,Senior,Paleontology,Male,Athlete,72.05,177,Nonsmoker,5.124,00:05:51,94.38,89.54,82.12,82.54,In state,Off-campus,Car,28,3,12
+31575,8/18/1991,01-Aug-11,08-May-17,Senior,Latin,Male,Athlete,65.77,167.12,Nonsmoker,4.974,00:05:29,76.02,71.41,72.19,72.54,In state,Off-campus,Car,33,5,9
+41762,4/17/1991,01-Aug-11,08-May-17,Senior,Forensic  science,Male,Athlete,65.45,176.93,Nonsmoker,5.234,00:06:45,79.18,86.06,63.77,70.28,Out of state,Off-campus,Car,28,4,13
+43596,3/24/1991,01-Aug-11,09-May-16,Senior,Art History,Male,Athlete,69.57,182.52,Nonsmoker,4.748,00:06:20,70.73,84.95,75.84,76.98,In state,Off-campus,Bike,7,7,11
+47709,02/03/1991,01-Aug-11,09-May-16,Senior,nutrition,Male,Non-athlete,84.16,208.06,Past smoker,8.034,00:06:25,89.25,87.09,66.9,80.91,In state,Off-campus,Walk,14,10,6
+22167,12/10/1990,01-Aug-11,09-May-16,Senior,stage management,Male,Non-athlete,67.02,214.95,Nonsmoker,7.61,00:09:01,80.08,75.46,71.2,74.78,In state,Off-campus,Car,37,4,16
+35886,6/27/1990,01-Aug-11,09-May-16,Senior,Chemical Engineering,Male,Athlete,74.49,214.03,Nonsmoker,4.984,00:06:44,80.02,84.81,64.96,67.97,In state,Off-campus,Car,20,6,10
+41168,4/23/1990,01-Aug-11,08-May-17,Senior,HDFS,Male,Athlete,80.86,226.48,Nonsmoker,5.998,00:06:10,73.63,79.24,71.05,78.69,In state,Off-campus,Car,24,4,10
+42826,04/03/1990,01-Aug-11,09-May-16,Senior,Political Science,Male,Athlete,66.91,156.65,Past smoker,5.648,00:07:08,83.41,86.06,77.26,79.55,In state,Off-campus,Public transit,53,5,5
+44968,03/09/1990,01-Aug-11,08-May-17,Senior,psychology,Male,Non-athlete,80.73,225.58,Nonsmoker,7.079,00:06:45,88.62,78.27,68.66,77.58,In state,Off-campus,Car,28,3,10
+46439,2/16/1990,01-Aug-11,09-May-16,Senior,bachelor of fine arts in theater,Female,Non-athlete,63.25,191.19,Nonsmoker,6.9,00:09:17,84.35,74.53,55.72,86.93,In state,Off-campus,Walk,9,6,13
+48958,1/17/1990,01-Aug-11,09-May-16,Senior,Fein Arts,Female,Athlete,66.14,158.98,Current smoker,7.079,00:07:58,85.75,77.39,44.7,80.65,In state,Off-campus,Car,31,8,7
+49572,01/09/1990,01-Aug-11,09-May-16,Senior,Sport Medicine,Female,Non-athlete,60.68,122.24,Current smoker,7.747,00:09:05,75.69,78.1,47.1,79.72,In state,Off-campus,Car,31,7,7
+30139,09/04/1989,01-Aug-11,08-May-17,Senior,Accounting,Male,Athlete,76.18,208.45,Nonsmoker,5.115,00:07:19,86.22,79.21,68.17,72.81,In state,Off-campus,Bike,13,3,14
+38872,5/19/1989,01-Aug-11,08-May-17,Senior,commm studies,Female,Non-athlete,60.2,183.13,Current smoker,6.111,00:09:28,83.49,84.04,76.01,87.54,In state,Off-campus,Car,32,4,23
+36563,6/17/1988,01-Aug-11,09-May-16,Senior,Marketing,Female,Non-athlete,66.26,151.68,Nonsmoker,7.036,00:10:59,83.53,80.02,66.33,84.21,In state,Off-campus,Car,27,5,12
